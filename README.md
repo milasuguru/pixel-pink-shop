@@ -34,7 +34,7 @@ SVG   — все иллюстрации нарисованы вручную
 ## Запуск локально
 
 ```bash
-git clone https://github.com/ВАШ_НИК/pixel-pink-shop.git
+git clone https://github.com/milasuguru/pixel-pink-shop.git
 cd pixel-pink-shop
 open index.html  
 ```
