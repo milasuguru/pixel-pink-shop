@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel Pink — Периферия</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="catalog">
+  <header class="head">
+    <div>
+      <p class="head__eyebrow">Desk Setup · осень 2026</p>
+      <h1 class="head__title">Периферия<br>для тех, кто <em>замечает<br>детали</em></h1>
+    </div>
+    <div class="head__right">
+      <p class="head__desc">Только то, что прошло через наши руки. Каждый гаджет — хорош снаружи и внутри.</p>
+      <span class="head__stat">6 устройств · 5 200 — 14 900 ₽</span>
+    </div>
+  </header>
+
+  <nav class="filters" aria-label="Категории товаров">
+    <button class="filter filter--on" type="button" data-cat="all">Всё</button>
+    <button class="filter" type="button" data-cat="input">Ввод</button>
+    <button class="filter" type="button" data-cat="audio">Аудио</button>
+    <button class="filter" type="button" data-cat="video">Видео</button>
+    <button class="filter" type="button" data-cat="hub">Хабы</button>
+    <button class="filter" type="button" data-cat="light">Свет</button>
+  </nav>
+
+  <div class="grid">
+
+    <article class="card card--wide" data-cat="input">
+      <div class="card__img">
+        <span class="badge badge--new">NEW</span>
+        <span class="stk">✓ В наличии</span>
+
+        <svg viewBox="0 0 560 250" preserveAspectRatio="xMidYMid meet" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g-kbd-bg" x1="0" y1="0" x2="560" y2="250" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFF5FA"/>
+              <stop offset="100%" stop-color="#FFE0EE"/>
+            </linearGradient>
+            <linearGradient id="g-kbd-body" x1="55" y1="30" x2="505" y2="220" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFFFFF"/>
+              <stop offset="100%" stop-color="#FDF0F7"/>
+            </linearGradient>
+            <filter id="f-kbd">
+              <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="rgba(217,21,103,.14)"/>
+            </filter>
+          </defs>
+          <rect width="560" height="250" fill="url(#g-kbd-bg)"/>
+          <rect x="55" y="30" width="450" height="186" rx="18" fill="url(#g-kbd-body)" stroke="#EDD0E0" stroke-width="1.5" filter="url(#f-kbd)"/>
+          <rect x="67" y="34" width="426" height="3" rx="1.5" fill="#D91567" opacity="0.5"/>
+
+          <rect x="72" y="52" width="28" height="20" rx="5" fill="#D91567"/>
+
+          <rect x="108" y="52" width="20" height="20" rx="3.5" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="132" y="52" width="20" height="20" rx="3.5" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="156" y="52" width="20" height="20" rx="3.5" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="180" y="52" width="20" height="20" rx="3.5" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="208" y="52" width="20" height="20" rx="3.5" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="232" y="52" width="20" height="20" rx="3.5" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="256" y="52" width="20" height="20" rx="3.5" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="280" y="52" width="20" height="20" rx="3.5" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="308" y="52" width="20" height="20" rx="3.5" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="332" y="52" width="20" height="20" rx="3.5" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="356" y="52" width="20" height="20" rx="3.5" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="380" y="52" width="20" height="20" rx="3.5" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="408" y="52" width="42" height="20" rx="3.5" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+
+          <circle cx="474" cy="62" r="14" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1.5"/>
+          <circle cx="474" cy="62" r="8"  fill="#F5E0EE"/>
+          <circle cx="474" cy="62" r="3.5" fill="#D91567"/>
+          <line x1="474" y1="49" x2="474" y2="53" stroke="#EDD0E0" stroke-width="1.5" stroke-linecap="round"/>
+
+          <rect x="72"  y="80" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="99"  y="80" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="126" y="80" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="153" y="80" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="180" y="80" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="207" y="80" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="234" y="80" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="261" y="80" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="288" y="80" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="315" y="80" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="342" y="80" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="369" y="80" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="396" y="80" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="423" y="80" width="59" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+
+          <rect x="72"  y="108" width="40" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="116" y="108" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="143" y="108" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="170" y="108" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="197" y="108" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="224" y="108" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="251" y="108" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="278" y="108" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="305" y="108" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="332" y="108" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="359" y="108" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="386" y="108" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+
+          <rect x="413" y="108" width="69" height="22" rx="4" fill="#D91567"/>
+
+          <rect x="72"  y="136" width="46" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="122" y="136" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="149" y="136" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="176" y="136" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="203" y="136" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="230" y="136" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="257" y="136" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="284" y="136" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="311" y="136" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="338" y="136" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="365" y="136" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="392" y="136" width="90" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+
+          <rect x="72"  y="164" width="54" height="22" rx="4" fill="#D91567" opacity=".82"/>
+          <rect x="130" y="164" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="157" y="164" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="184" y="164" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="211" y="164" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="238" y="164" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="265" y="164" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="292" y="164" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="319" y="164" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="346" y="164" width="23" height="22" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="373" y="164" width="109" height="22" rx="4" fill="#D91567" opacity=".82"/>
+
+          <rect x="72"  y="192" width="36" height="18" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="112" y="192" width="28" height="18" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="144" y="192" width="28" height="18" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+
+          <rect x="176" y="192" width="178" height="18" rx="4" fill="#D91567"/>
+          <rect x="358" y="192" width="28" height="18" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="390" y="192" width="28" height="18" rx="4" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="422" y="192" width="20" height="18" rx="3.5" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="446" y="192" width="20" height="18" rx="3.5" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="470" y="192" width="12" height="18" rx="3.5" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1"/>
+
+          <rect x="446" y="180" width="20" height="10" rx="3" fill="#D91567" opacity=".7"/>
+        </svg>
+      </div>
+
+      <div class="card__panel">
+        <div class="row">
+          <h2 class="card__name">Клавиатура Pulse 75%</h2>
+          <div class="prices"><span class="price">11 900 ₽</span></div>
+        </div>
+        <p class="spec">hot-swap · gateron pink · wireless · aluminium case</p>
+        <div class="foot">
+          <div class="dots">
+            <button class="dot dot--on" style="background:#D91567" title="Pink" aria-label="Цвет Pink"></button>
+            <button class="dot" style="background:#1F1A1D" title="Black" aria-label="Цвет Black"></button>
+            <button class="dot" style="background:#F2F0ED;box-shadow:0 0 0 1.5px var(--line)" title="White" aria-label="Цвет White"></button>
+            <button class="dot" style="background:#5B7BA8" title="Blue" aria-label="Цвет Blue"></button>
+          </div>
+          <button class="btn" type="button">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="5.5" cy="13.5" r="1.2"/><circle cx="11.5" cy="13.5" r="1.2"/>
+              <path d="M1 1.5h2.2l2 7.5h7.5L14 4H4.5"/>
+            </svg>
+            В корзину
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="video">
+      <div class="card__img">
+        <span class="badge badge--hit">ХИТ</span>
+        <span class="stk">✓ В наличии</span>
+
+        <svg viewBox="0 0 280 240" preserveAspectRatio="xMidYMid meet" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="g-cam-bg" cx="50%" cy="44%" r="66%">
+              <stop offset="0%" stop-color="#FFF8FC"/>
+              <stop offset="100%" stop-color="#FFDBEE"/>
+            </radialGradient>
+            <radialGradient id="g-lens" cx="34%" cy="32%" r="62%">
+              <stop offset="0%" stop-color="#3B2D58"/>
+              <stop offset="100%" stop-color="#120E22"/>
+            </radialGradient>
+            <filter id="f-cam">
+              <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="rgba(217,21,103,.13)"/>
+            </filter>
+          </defs>
+          <rect width="280" height="240" fill="url(#g-cam-bg)"/>
+          <rect x="72" y="56" width="136" height="96" rx="22" fill="#FFFFFF" stroke="#EDD0E0" stroke-width="1.5" filter="url(#f-cam)"/>
+          <circle cx="140" cy="104" r="38" fill="#F5E8F5"/>
+          <circle cx="140" cy="104" r="31" fill="#EDD0E8"/>
+          <circle cx="140" cy="104" r="24" fill="url(#g-lens)"/>
+          <circle cx="140" cy="104" r="34" fill="none" stroke="#D91567" stroke-width="2"/>
+          <circle cx="140" cy="104" r="11" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="4"/>
+          <ellipse cx="130" cy="96" rx="6" ry="4" fill="rgba(255,255,255,.36)" transform="rotate(-35 130 96)"/>
+          <circle cx="150" cy="97" r="2.5" fill="rgba(255,255,255,.26)"/>
+          <circle cx="196" cy="64" r="4.5" fill="#1A9E83"/>
+          <circle cx="196" cy="64" r="2"   fill="rgba(255,255,255,.55)"/>
+          <line x1="80"  y1="108" x2="86"  y2="108" stroke="#EDD0E0" stroke-width="1" stroke-linecap="round"/>
+          <line x1="194" y1="108" x2="200" y2="108" stroke="#EDD0E0" stroke-width="1" stroke-linecap="round"/>
+          <rect x="116" y="150" width="48" height="12" rx="6" fill="#F5E4F0" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="126" y="160" width="28" height="28" rx="5" fill="#FFFFFF" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="134" y="186" width="12" height="6" rx="2" fill="#EDD0E0"/>
+          <line x1="126" y1="174" x2="154" y2="174" stroke="#EDD0E0" stroke-width="1" stroke-linecap="round"/>
+          <path d="M196 152 q18 0 18 24" fill="none" stroke="#EDD0E0" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <div class="card__panel">
+        <div class="row">
+          <h2 class="card__name">Камера Frame 4K</h2>
+          <div class="prices">
+            <span class="price price--old">9 900 ₽</span>
+            <span class="price">8 400 ₽</span>
+          </div>
+        </div>
+        <p class="spec">4K · 60fps · auto-focus · usb-c</p>
+        <div class="foot">
+          <div class="stars">★★★★★ <b>4.9 (128)</b></div>
+          <button class="btn" type="button">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="5.5" cy="13.5" r="1.2"/><circle cx="11.5" cy="13.5" r="1.2"/>
+              <path d="M1 1.5h2.2l2 7.5h7.5L14 4H4.5"/>
+            </svg>
+            В корзину
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="input">
+      <div class="card__img">
+        <span class="badge badge--sale">−15%</span>
+        <span class="stk">✓ Осталось 4</span>
+
+        <svg viewBox="0 0 280 240" preserveAspectRatio="xMidYMid meet" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="g-mouse-bg" cx="50%" cy="48%" r="60%">
+              <stop offset="0%" stop-color="#FFF5FA"/>
+              <stop offset="100%" stop-color="#FFE4F0"/>
+            </radialGradient>
+            <linearGradient id="g-mouse" x1="105" y1="48" x2="175" y2="198" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFFFFF"/>
+              <stop offset="100%" stop-color="#F8EEF5"/>
+            </linearGradient>
+            <filter id="f-mouse">
+              <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="rgba(217,21,103,.14)"/>
+            </filter>
+          </defs>
+          <rect width="280" height="240" fill="url(#g-mouse-bg)"/>
+          <path d="M140 48 C100 48 86 82 86 112 C86 158 104 194 140 198 C176 194 194 158 194 112 C194 82 180 48 140 48 Z" fill="url(#g-mouse)" stroke="#EDD0E0" stroke-width="1.5" filter="url(#f-mouse)"/>
+          <line x1="140" y1="50" x2="140" y2="122" stroke="#EDD0E0" stroke-width="1.2"/>
+          <rect x="133" y="72" width="14" height="34" rx="7" fill="#F0DCEA" stroke="#EDD0E0" stroke-width="1"/>
+          <line x1="133" y1="80"  x2="147" y2="80"  stroke="rgba(237,208,224,.8)" stroke-width="1"/>
+          <line x1="133" y1="85"  x2="147" y2="85"  stroke="rgba(237,208,224,.8)" stroke-width="1"/>
+          <line x1="133" y1="90"  x2="147" y2="90"  stroke="rgba(237,208,224,.8)" stroke-width="1"/>
+          <line x1="133" y1="95"  x2="147" y2="95"  stroke="rgba(237,208,224,.8)" stroke-width="1"/>
+          <line x1="133" y1="100" x2="147" y2="100" stroke="rgba(237,208,224,.8)" stroke-width="1"/>
+          <rect x="131" y="114" width="18" height="7" rx="3.5" fill="#D91567"/>
+          <rect x="83" y="108" width="5" height="22" rx="2.5" fill="#F0DCEA" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="83" y="115" width="5" height="8"  rx="2.5" fill="#EDD0E0"/>
+          <rect x="133" y="190" width="14" height="4" rx="2" fill="#D91567"/>
+          <path d="M108 182 Q140 190 172 182" fill="none" stroke="#D91567" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>
+        </svg>
+      </div>
+
+      <div class="card__panel">
+        <div class="row">
+          <h2 class="card__name">Мышь Vector Wireless</h2>
+          <div class="prices">
+            <span class="price price--old">7 400 ₽</span>
+            <span class="price">6 300 ₽</span>
+          </div>
+        </div>
+        <p class="spec">26 000 dpi · 63 г · wireless · usb-c</p>
+        <div class="foot">
+          <div class="dots">
+            <button class="dot dot--on" style="background:#D91567" title="Pink"  aria-label="Цвет Pink"></button>
+            <button class="dot" style="background:#F5F3EF;box-shadow:0 0 0 1.5px var(--line)" title="White" aria-label="Цвет White"></button>
+            <button class="dot" style="background:#1F1A1D" title="Black" aria-label="Цвет Black"></button>
+          </div>
+          <button class="btn" type="button">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="5.5" cy="13.5" r="1.2"/><circle cx="11.5" cy="13.5" r="1.2"/>
+              <path d="M1 1.5h2.2l2 7.5h7.5L14 4H4.5"/>
+            </svg>
+            В корзину
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="hub">
+      <div class="card__img">
+        <span class="badge badge--new">7‑IN‑1</span>
+        <span class="stk">✓ В наличии</span>
+
+        <svg viewBox="0 0 280 240" preserveAspectRatio="xMidYMid meet" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g-hub-bg" x1="0" y1="0" x2="280" y2="240" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFF0F7"/>
+              <stop offset="100%" stop-color="#FFDBEE"/>
+            </linearGradient>
+            <linearGradient id="g-hub" x1="56" y1="96" x2="224" y2="148" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFFFFF"/>
+              <stop offset="100%" stop-color="#F8EEF5"/>
+            </linearGradient>
+            <filter id="f-hub">
+              <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="rgba(217,21,103,.13)"/>
+            </filter>
+          </defs>
+          <rect width="280" height="240" fill="url(#g-hub-bg)"/>
+          <rect x="56" y="96" width="168" height="46" rx="13" fill="url(#g-hub)" stroke="#EDD0E0" stroke-width="1.5" filter="url(#f-hub)"/>
+          <path d="M56 128 Q56 142 69 142 L211 142 Q224 142 224 128" fill="#F0DCE8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="224" y="108" width="12" height="22" rx="5" fill="#F8EEF5" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="76"  y="102" width="18" height="11" rx="2" fill="#D91567" opacity=".75"/>
+          <rect x="100" y="103" width="12" height="9"  rx="2" fill="#D91567" opacity=".45"/>
+          <rect x="118" y="103" width="14" height="9"  rx="2" fill="#F0DCE8" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="140" y="102" width="13" height="11" rx="2" fill="#EDD8E8" stroke="#DCC4D8" stroke-width="1"/>
+          <rect x="158" y="102" width="13" height="11" rx="2" fill="#EDD8E8" stroke="#DCC4D8" stroke-width="1"/>
+          <rect x="176" y="102" width="13" height="11" rx="2" fill="#EDD8E8" stroke="#DCC4D8" stroke-width="1"/>
+          <circle cx="68" cy="119" r="6" fill="#F0DCE8" stroke="#DCC4D8" stroke-width="1"/>
+          <circle cx="68" cy="119" r="3" fill="#C0A0B4"/>
+          <circle cx="72" cy="102" r="3.5" fill="#1A9E83"/>
+          <circle cx="72" cy="102" r="1.5" fill="rgba(255,255,255,.55)"/>
+          <line x1="56" y1="119" x2="36" y2="119" stroke="#EDD0E0" stroke-width="2.5" stroke-linecap="round"/>
+          <rect x="24" y="113" width="14" height="12" rx="4" fill="#D91567" opacity=".6"/>
+          <rect x="72"  y="130" width="60" height="4" rx="2" fill="#EDD0E0" opacity=".6"/>
+          <rect x="138" y="130" width="30" height="4" rx="2" fill="#EDD0E0" opacity=".4"/>
+        </svg>
+      </div>
+
+      <div class="card__panel">
+        <div class="row">
+          <h2 class="card__name">USB-C Хаб Dock 7</h2>
+          <div class="prices"><span class="price">5 200 ₽</span></div>
+        </div>
+        <p class="spec">hdmi 4k · pd 100w · 3×usb-a · sd/tf · audio</p>
+        <div class="foot">
+          <div class="stars">★★★★☆ <b>4.7 (84)</b></div>
+          <button class="btn" type="button">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="5.5" cy="13.5" r="1.2"/><circle cx="11.5" cy="13.5" r="1.2"/>
+              <path d="M1 1.5h2.2l2 7.5h7.5L14 4H4.5"/>
+            </svg>
+            В корзину
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-cat="audio">
+      <div class="card__img">
+        <span class="badge badge--new">NEW</span>
+        <span class="stk">✓ В наличии</span>
+
+        <svg viewBox="0 0 280 240" preserveAspectRatio="xMidYMid meet" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="g-mic-bg" cx="50%" cy="42%" r="62%">
+              <stop offset="0%" stop-color="#FFF5FA"/>
+              <stop offset="100%" stop-color="#FFDCEA"/>
+            </radialGradient>
+            <linearGradient id="g-mic-cap" x1="120" y1="40" x2="160" y2="130" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFFFFF"/>
+              <stop offset="100%" stop-color="#F8EEF5"/>
+            </linearGradient>
+            <filter id="f-mic">
+              <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="rgba(217,21,103,.12)"/>
+            </filter>
+          </defs>
+          <rect width="280" height="240" fill="url(#g-mic-bg)"/>
+          <ellipse cx="140" cy="214" rx="44" ry="9" fill="#EDD0E0"/>
+          <rect x="136" y="176" width="8" height="40" rx="3" fill="#E8C8DC"/>
+          <path d="M140 176 L140 148" stroke="#E8C8DC" stroke-width="7" stroke-linecap="round"/>
+          <rect x="118" y="40" width="44" height="110" rx="22" fill="url(#g-mic-cap)" stroke="#EDD0E0" stroke-width="1.5" filter="url(#f-mic)"/>
+          <line x1="120" y1="56"  x2="160" y2="56"  stroke="#EDD0E0" stroke-width=".9"/>
+          <line x1="119" y1="63"  x2="161" y2="63"  stroke="#EDD0E0" stroke-width=".9"/>
+          <line x1="118" y1="70"  x2="162" y2="70"  stroke="#EDD0E0" stroke-width=".9"/>
+          <line x1="118" y1="77"  x2="162" y2="77"  stroke="#EDD0E0" stroke-width=".9"/>
+          <line x1="118" y1="84"  x2="162" y2="84"  stroke="#EDD0E0" stroke-width=".9"/>
+          <line x1="118" y1="91"  x2="162" y2="91"  stroke="#EDD0E0" stroke-width=".9"/>
+          <line x1="118" y1="98"  x2="162" y2="98"  stroke="#EDD0E0" stroke-width=".9"/>
+          <line x1="118" y1="105" x2="162" y2="105" stroke="#EDD0E0" stroke-width=".9"/>
+          <line x1="119" y1="112" x2="161" y2="112" stroke="#EDD0E0" stroke-width=".9"/>
+          <line x1="120" y1="119" x2="160" y2="119" stroke="#EDD0E0" stroke-width=".9"/>
+          <ellipse cx="140" cy="40" rx="22" ry="7" fill="#EDD0E0"/>
+          <rect x="124" y="136" width="32" height="14" rx="5" fill="#F5E0EE" stroke="#EDD0E0" stroke-width="1"/>
+          <rect x="130" y="132" width="20" height="3"  rx="1.5" fill="#D91567" opacity=".7"/>
+          <circle cx="140" cy="162" r="9"   fill="#D91567"/>
+          <circle cx="140" cy="162" r="5.5" fill="#FDEAF3"/>
+          <circle cx="140" cy="162" r="2"   fill="#D91567"/>
+        </svg>
+      </div>
+
+      <div class="card__panel">
+        <div class="row">
+          <h2 class="card__name">Микрофон Echo X</h2>
+          <div class="prices"><span class="price">9 700 ₽</span></div>
+        </div>
+        <p class="spec">кардиоида · usb-c · 192kHz / 24bit</p>
+        <div class="foot">
+          <div class="stars">★★★★★ <b>5.0 (47)</b></div>
+          <button class="btn" type="button">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="5.5" cy="13.5" r="1.2"/><circle cx="11.5" cy="13.5" r="1.2"/>
+              <path d="M1 1.5h2.2l2 7.5h7.5L14 4H4.5"/>
+            </svg>
+            В корзину
+          </button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card card--wide" data-cat="audio">
+      <div class="card__img">
+        <span class="badge badge--hit">ХИТ ПРОДАЖ</span>
+        <span class="stk">✓ В наличии</span>
+
+        <svg viewBox="0 0 560 250" preserveAspectRatio="xMidYMid meet" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="g-hp-bg" x1="0" y1="0" x2="560" y2="250" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFF0F7"/>
+              <stop offset="100%" stop-color="#FFE4F2"/>
+            </linearGradient>
+            <radialGradient id="g-cup-l" cx="34%" cy="32%" r="62%">
+              <stop offset="0%" stop-color="#FFFFFF"/>
+              <stop offset="100%" stop-color="#F5E8F2"/>
+            </radialGradient>
+            <radialGradient id="g-cup-r" cx="34%" cy="32%" r="62%">
+              <stop offset="0%" stop-color="#FFFFFF"/>
+              <stop offset="100%" stop-color="#F5E8F2"/>
+            </radialGradient>
+            <filter id="f-cup">
+              <feDropShadow dx="0" dy="10" stdDeviation="16" flood-color="rgba(217,21,103,.15)"/>
+            </filter>
+          </defs>
+          <rect width="560" height="250" fill="url(#g-hp-bg)"/>
+          <path d="M162 152 C162 64 398 64 398 152" fill="none" stroke="#EDD0E0" stroke-width="14" stroke-linecap="round"/>
+          <path d="M186 142 C186 80 374 80 374 142" fill="none" stroke="#FFF5F8" stroke-width="9"  stroke-linecap="round"/>
+          <path d="M218 116 C218 88 342 88 342 116" fill="none" stroke="#D91567" stroke-width="2.5" stroke-linecap="round" opacity=".5"/>
+
+          <g filter="url(#f-cup)">
+            <ellipse cx="152" cy="162" rx="58" ry="65" fill="url(#g-cup-l)" stroke="#EDD0E0" stroke-width="1.5"/>
+          </g>
+          <ellipse cx="152" cy="162" rx="44" ry="50" fill="#FFF0F7" stroke="#EDD0E0" stroke-width="1"/>
+          <ellipse cx="152" cy="162" rx="30" ry="34" fill="#F0D8EA"/>
+          <line x1="131" y1="150" x2="173" y2="150" stroke="rgba(255,255,255,.55)" stroke-width="1.2"/>
+          <line x1="127" y1="157" x2="177" y2="157" stroke="rgba(255,255,255,.55)" stroke-width="1.2"/>
+          <line x1="124" y1="164" x2="180" y2="164" stroke="rgba(255,255,255,.55)" stroke-width="1.2"/>
+          <line x1="127" y1="171" x2="177" y2="171" stroke="rgba(255,255,255,.55)" stroke-width="1.2"/>
+          <line x1="131" y1="178" x2="173" y2="178" stroke="rgba(255,255,255,.55)" stroke-width="1.2"/>
+          <path d="M114 192 Q152 202 190 192" fill="none" stroke="#D91567" stroke-width="2.5" stroke-linecap="round" opacity=".65"/>
+          <circle cx="152" cy="212" r="7" fill="#D91567"/>
+          <circle cx="152" cy="212" r="4" fill="#FDEAF3"/>
+
+          <g filter="url(#f-cup)">
+            <ellipse cx="408" cy="162" rx="58" ry="65" fill="url(#g-cup-r)" stroke="#EDD0E0" stroke-width="1.5"/>
+          </g>
+          <ellipse cx="408" cy="162" rx="44" ry="50" fill="#FFF0F7" stroke="#EDD0E0" stroke-width="1"/>
+          <ellipse cx="408" cy="162" rx="30" ry="34" fill="#F0D8EA"/>
+          <line x1="387" y1="150" x2="429" y2="150" stroke="rgba(255,255,255,.55)" stroke-width="1.2"/>
+          <line x1="383" y1="157" x2="433" y2="157" stroke="rgba(255,255,255,.55)" stroke-width="1.2"/>
+          <line x1="380" y1="164" x2="436" y2="164" stroke="rgba(255,255,255,.55)" stroke-width="1.2"/>
+          <line x1="383" y1="171" x2="433" y2="171" stroke="rgba(255,255,255,.55)" stroke-width="1.2"/>
+          <line x1="387" y1="178" x2="429" y2="178" stroke="rgba(255,255,255,.55)" stroke-width="1.2"/>
+          <path d="M370 192 Q408 202 446 192" fill="none" stroke="#D91567" stroke-width="2.5" stroke-linecap="round" opacity=".65"/>
+          <circle cx="436" cy="140" r="12" fill="#FFF5F8" stroke="#EDD0E0" stroke-width="1.5"/>
+          <circle cx="436" cy="140" r="6"  fill="#F0DCE8"/>
+          <circle cx="436" cy="140" r="3"  fill="#D91567"/>
+          <line x1="436" y1="129" x2="436" y2="133" stroke="rgba(255,255,255,.6)" stroke-width="1.5" stroke-linecap="round"/>
+          <rect x="458" y="160" width="4" height="10" rx="2" fill="#EDD0E0"/>
+        </svg>
+      </div>
+
+      <div class="card__panel">
+        <div class="row">
+          <h2 class="card__name">Наушники Arc Pro Wireless</h2>
+          <div class="prices"><span class="price">14 900 ₽</span></div>
+        </div>
+        <p class="spec">40 мм · ANC · 32 ч · bluetooth 5.3 · usb-c</p>
+        <div class="foot">
+          <div class="dots">
+            <button class="dot dot--on" style="background:#D91567" title="Pink"   aria-label="Цвет Pink"></button>
+            <button class="dot" style="background:#1F1A1D"           title="Black"  aria-label="Цвет Black"></button>
+            <button class="dot" style="background:#8474A8"           title="Purple" aria-label="Цвет Purple"></button>
+          </div>
+          <button class="btn" type="button">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="5.5" cy="13.5" r="1.2"/><circle cx="11.5" cy="13.5" r="1.2"/>
+              <path d="M1 1.5h2.2l2 7.5h7.5L14 4H4.5"/>
+            </svg>
+            В корзину
+          </button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
